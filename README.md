@@ -220,6 +220,8 @@ This module does not cache. Every call to `resolve()` makes a fresh RPC request 
 
 ## Testing
 
+For development with pkc-js 0.0.194, use Node 22.23.5+ on 22.x, 24.22.3+ on 24.x, or 26.15.1+ on 26.x.
+
 Run the full test suite with:
 
 ```bash
